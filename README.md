@@ -36,7 +36,7 @@ Collision counts were not adjusted for road length, traffic volume, or vehicle m
 
 ## DOWNLOADS:
 - [Download ArcGIS Pro Project Package (.ppkx)](https://github.com/brooklynhouse41/Deer-Vehicle-Collisions-in-GA/releases/tag/v1.0)
-- [View Project Report (PDF)](report/Deer_Vehicle_Collisions_Georgia_Report.pdf)
+- [View Project Report (PDF)](report/Deer%20Vehicle%20Collisions%20in%20Georgia%20Report.pdf)
 
 ---
 
