@@ -34,6 +34,10 @@ Additional background research: [Stickles et al. (2015), Using Deer-Vehicle Coll
 ## LIMITATIONS:
 Collision counts were not adjusted for road length, traffic volume, or vehicle miles traveled. Therefore, higher collision frequencies do not necessarily indicate higher collision risk.
 
+## DOWNLOADS:
+- [Download ArcGIS Pro Project Package (.ppkx)](https://github.com/brooklynhouse41/Deer-Vehicle-Collisions-in-GA/releases/tag/v1.0)
+- [View Project Report (PDF)](report/Deer_Vehicle_Collisions_Georgia_Report.pdf)
+
 ---
 
 *Academic project completed for GIS 5510 at Jacksonville State University.*
